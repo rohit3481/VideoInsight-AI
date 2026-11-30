@@ -1,0 +1,44 @@
+# API keys and secrets
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+.venv/
+.venv311/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Generated audio and video
+downloades/
+downloads/
+uploaded_videos/
+
+# Local vector databases
+vector_db/
+video_vector_db/
+
+# Local test data
+timestamp_output.json
+
+# Backup files
+baseline_backup/
+*.bak
+app_original.py
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
