@@ -1,4 +1,4 @@
-﻿
+
 import os
 import time
 import hashlib
@@ -34,7 +34,7 @@ from core.conversational_rag import (
 
 st.set_page_config(
     page_title="VideoInsight AI",
-    page_icon="ðŸŽ¬",
+    page_icon="🎬",
     layout="wide",
     initial_sidebar_state="expanded"
 )
@@ -368,7 +368,7 @@ def display_chat_details(message):
 
 with st.sidebar:
 
-    st.title("ðŸŽ¬ VideoInsight AI")
+    st.title("🎬 VideoInsight AI")
 
     st.caption(
         "Evidence-based video intelligence"
@@ -1028,25 +1028,25 @@ else:
 
     st.code(
         "Video / Audio\n"
-        "      â†“\n"
+        "      ↓\n"
         "Audio Processing\n"
-        "      â†“\n"
+        "      ↓\n"
         "Timestamp-aware Transcription\n"
-        "      â†“\n"
+        "      ↓\n"
         "Overlapping Context Chunks\n"
-        "      â†“\n"
+        "      ↓\n"
         "MiniLM Embeddings\n"
-        "      â†“\n"
+        "      ↓\n"
         "ChromaDB + Video ID Filtering\n"
-        "      â†“\n"
+        "      ↓\n"
         "User Question + Conversation Memory\n"
-        "      â†“\n"
+        "      ↓\n"
         "History-aware Query Rewriting\n"
-        "      â†“\n"
+        "      ↓\n"
         "Adaptive Semantic Retrieval\n"
-        "      â†“\n"
+        "      ↓\n"
         "Groq LLM\n"
-        "      â†“\n"
+        "      ↓\n"
         "Answer + Validated Source IDs",
         language="text"
     )
