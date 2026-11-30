@@ -1,5 +1,5 @@
 # VideoInsight AI — Conversational Video Intelligence using RAG
-
+[![Live Demo](https://img.shields.io/badge/Streamlit-Live%20Demo-FF4B4B?logo=streamlit&logoColor=white)](https://videoinsight-ai-cddjesmbnnyljginvnyxop.streamlit.app/)
 ## Project Overview
 
 VideoInsight AI is an AI-powered multimedia intelligence application that transforms unstructured video and audio content into searchable knowledge using Retrieval-Augmented Generation (RAG).
